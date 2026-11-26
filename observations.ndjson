@@ -1,0 +1,16 @@
+{"seq": 1, "device": "segment-A", "kind": "probe", "at": 0, "direction": "down", "port": "A0", "unit": "SN-11", "address": 12, "connection": "wired", "install": "A-0"}
+{"seq": 2, "device": "segment-A", "kind": "probe", "at": 1, "direction": "up", "port": "A0", "unit": "SN-11", "address": 12, "connection": "wired", "install": "A-0"}
+{"seq": 3, "device": "segment-B", "kind": "probe", "at": 2, "direction": "down", "port": "B1", "unit": "SN-22", "address": 12, "connection": "wired", "install": "B-2"}
+{"seq": 4, "device": "segment-B", "kind": "probe", "at": 3, "direction": "up", "port": "B1", "unit": "SN-22", "address": 12, "connection": "wired", "install": "B-2"}
+{"seq": 5, "device": "segment-A", "kind": "readback", "at": 4, "unit": "SN-11", "port": "A0", "address": 12, "install": "A-0", "measurement": {"current": 0.2, "pulse": 1}, "refs": [1, 2]}
+{"seq": 6, "device": "desk", "kind": "bridge", "at": 9, "left": "segment-A", "right": "segment-B", "open": true}
+{"seq": 7, "device": "pad-one", "kind": "intent", "at": 10, "base": "A-0", "port": "A0", "unit": "SN-33", "address": 13, "id": "tool-57"}
+{"seq": 8, "device": "pad-two", "kind": "intent", "at": 8, "arrived": 25, "base": "A-0", "port": "A0", "unit": "SN-11", "address": 12, "measurement": {"current": 0.5}, "id": "tool-58"}
+{"seq": 9, "device": "segment-A", "kind": "ack", "at": 11, "address": 12, "id": "tool-58", "claimed": "accepted", "refs": [6, 8]}
+{"seq": 10, "device": "segment-A", "kind": "patch", "at": 13, "unit": "SN-33", "from": "SN-11", "port": "A0", "install": "A-1", "address": 12, "refs": [7]}
+{"seq": 11, "device": "segment-A", "kind": "pulse", "at": 15, "unit": "SN-33", "port": "A0", "address": 12, "install": "A-1", "channel": "current", "raw": 40, "refs": [10]}
+{"seq": 12, "device": "segment-A", "kind": "pulse", "at": 6, "arrived": 24, "unit": "SN-11", "port": "A0", "address": 12, "install": "A-0", "channel": "current", "raw": 40, "refs": [5]}
+{"seq": 13, "device": "desk", "kind": "bridge", "at": 28, "left": "segment-A", "right": "segment-B", "open": false, "refs": [6]}
+{"seq": 14, "device": "segment-A", "kind": "probe", "at": 29, "direction": "down", "port": "A0", "unit": "SN-33", "address": 13, "connection": "wired", "install": "A-1", "refs": [10, 13]}
+{"seq": 15, "device": "segment-A", "kind": "readback", "at": 31, "unit": "SN-33", "port": "A0", "address": 13, "install": "A-1", "measurement": {"current": 0.2, "pulse": 1}, "refs": [7, 14]}
+{"seq": 16, "device": "segment-A", "kind": "probe", "at": 33, "direction": "up", "port": "A0", "unit": "SN-33", "address": 13, "connection": "wired", "install": "A-1", "refs": [14, 15]}

@@ -1,0 +1,17 @@
+{
+  "segment-A": {
+    "kind": "bus"
+  },
+  "segment-B": {
+    "kind": "bus"
+  },
+  "desk": {
+    "kind": "console"
+  },
+  "pad-one": {
+    "kind": "handheld"
+  },
+  "pad-two": {
+    "kind": "handheld"
+  }
+}

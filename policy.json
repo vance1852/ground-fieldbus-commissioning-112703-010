@@ -1,0 +1,29 @@
+{
+  "lines": {
+    "east-feed": {
+      "channels": {
+        "current": {
+          "scale": 0.2,
+          "unit": "A"
+        },
+        "pulse": {
+          "scale": 1,
+          "unit": "count"
+        }
+      }
+    },
+    "west-feed": {
+      "channels": {
+        "current": {
+          "scale": 0.5,
+          "unit": "A"
+        }
+      }
+    }
+  },
+  "ports": {
+    "A0": "east-feed",
+    "B1": "west-feed"
+  },
+  "reach_max_age_s": 50
+}
